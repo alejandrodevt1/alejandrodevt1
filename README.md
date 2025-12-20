@@ -44,9 +44,19 @@
 <a href="https://github.com/alejandrodevt1/Ahorcado-Game-App">
   <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=alejandrodevt1&repo=Ahorcado-Game-App&theme=dark" />
 </a>
+<a href="https://github.com/alejandrodevt1/rick-morty-front-app">
+  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=alejandrodevt1&repo=rick-morty-front-app&theme=dark" />
+</a>
 
 ## Estadisticas del repositorio
 
-![stats](https://github-readme-stats.vercel.app/api?username=alejandrodevt1&show_icons=true&theme=dark) 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=alejandrodevt1&layout=compact&theme=dark)
-
+<table width="100%">
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="https://github-readme-stats.vercel.app/api?username=alejandrodevt1&show_icons=true&theme=dark" alt="Stats" />
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=alejandrodevt1&layout=compact&theme=dark" alt="Top Langs" />
+    </td>
+  </tr>
+</table>
