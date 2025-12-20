@@ -30,19 +30,19 @@
 
 ## Repositorios
 <a href="https://github.com/alejandrodevt1/angular-strapi-news-app">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=alejandrodevt1&repo=angular-strapi-news-app" />
+  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=alejandrodevt1&repo=angular-strapi-news-app&theme=dark" />
 </a>
 <a href="https://github.com/alejandrodevt1/InventoryManagmentApp">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=alejandrodevt1&repo=InventoryManagmentApp" />
+  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=alejandrodevt1&repo=InventoryManagmentApp&theme=dark" />
 </a>
 <a href="https://github.com/alejandrodevt1/sistema-tickets">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=alejandrodevt1&repo=sistema-tickets" />
+  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=alejandrodevt1&repo=sistema-tickets&theme=dark" />
 </a>
-<a href="https://github.com/alejandrodevt1/CalculadoraMatricesApp ">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=alejandrodevt1&repo=CalculadoraMatricesApp" />
+<a href="https://github.com/alejandrodevt1/CalculadoraMatricesApp">
+  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=alejandrodevt1&repo=CalculadoraMatricesApp&theme=dark" />
 </a>
 <a href="https://github.com/alejandrodevt1/Ahorcado-Game-App">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=alejandrodevt1&repo=Ahorcado-Game-App" />
+  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=alejandrodevt1&repo=Ahorcado-Game-App&theme=dark" />
 </a>
 
 ## Estadisticas del repositorio
