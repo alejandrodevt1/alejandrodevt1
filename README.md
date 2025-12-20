@@ -28,11 +28,25 @@
 ![Strapi](https://img.shields.io/badge/strapi-%232E7EEA.svg?style=for-the-badge&logo=strapi&logoColor=white)
 <br/>
 
+## Repositorios
+<a href="https://github.com/alejandrodevt1/angular-strapi-news-app">
+  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=alejandrodevt1&repo=angular-strapi-news-app" />
+</a>
+<a href="https://github.com/alejandrodevt1/InventoryManagmentApp">
+  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=alejandrodevt1&repo=InventoryManagmentApp" />
+</a>
+<a href="https://github.com/alejandrodevt1/sistema-tickets">
+  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=alejandrodevt1&repo=sistema-tickets" />
+</a>
+<a href="https://github.com/alejandrodevt1/CalculadoraMatricesApp ">
+  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=alejandrodevt1&repo=CalculadoraMatricesApp" />
+</a>
+<a href="https://github.com/alejandrodevt1/Ahorcado-Game-App">
+  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=alejandrodevt1&repo=Ahorcado-Game-App" />
+</a>
+
 ## Estadisticas del repositorio
 
 ![stats](https://github-readme-stats.vercel.app/api?username=alejandrodevt1&show_icons=true&theme=dark) 
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=alejandrodevt1&layout=compact&theme=dark)
 
-<a href="https://github.com/alejandrodevt1/angular-strapi-news-app">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=alejandrodevt1&repo=angular-strapi-news-app" />
-</a>
