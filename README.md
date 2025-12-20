@@ -49,14 +49,5 @@
 </a>
 
 ## Estadisticas del repositorio
-
-<table border="0" cellpadding="0" cellspacing="0" width="100%">
-  <tr>
-    <td align="center" valign="top" style="border: none;">
-      <img src="https://github-readme-stats.vercel.app/api?username=alejandrodevt1&show_icons=true&theme=dark" alt="Stats" />
-    </td>
-    <td align="center" valign="top" style="border: none;">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=alejandrodevt1&layout=compact&theme=dark" alt="Top Langs" />
-    </td>
-  </tr>
-</table>
+  <img src="https://github-readme-stats.vercel.app/api?username=alejandrodevt1&show_icons=true&theme=dark" alt="Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=alejandrodevt1&layout=compact&theme=dark" alt="Top Langs" />
