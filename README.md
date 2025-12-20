@@ -31,3 +31,8 @@
 ## Estadisticas del repositorio
 
 ![stats](https://github-readme-stats.vercel.app/api?username=alejandrodevt1&show_icons=true&theme=dark) 
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=alejandrodevt1&layout=compact&theme=dark)
+
+<a href="https://github.com/alejandrodevt1/angular-strapi-news-app">
+  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=alejandrodevt1&repo=angular-strapi-news-app" />
+</a>
