@@ -28,25 +28,6 @@
 ![Strapi](https://img.shields.io/badge/strapi-%232E7EEA.svg?style=for-the-badge&logo=strapi&logoColor=white)
 <br/>
 
-## Repositorios
-<a href="https://github.com/alejandrodevt1/angular-strapi-news-app">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=alejandrodevt1&repo=angular-strapi-news-app&theme=dark" />
-</a>
-<a href="https://github.com/alejandrodevt1/InventoryManagmentApp">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=alejandrodevt1&repo=InventoryManagmentApp&theme=dark" />
-</a>
-<a href="https://github.com/alejandrodevt1/sistema-tickets">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=alejandrodevt1&repo=sistema-tickets&theme=dark" />
-</a>
-<a href="https://github.com/alejandrodevt1/CalculadoraMatricesApp">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=alejandrodevt1&repo=CalculadoraMatricesApp&theme=dark" />
-</a>
-<a href="https://github.com/alejandrodevt1/Ahorcado-Game-App">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=alejandrodevt1&repo=Ahorcado-Game-App&theme=dark" />
-</a>
-<a href="https://github.com/alejandrodevt1/rick-morty-front-app">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=alejandrodevt1&repo=rick-morty-front-app&theme=dark" />
-</a>
 
 ## Estadisticas del repositorio
   <img src="https://github-readme-stats.vercel.app/api?username=alejandrodevt1&show_icons=true&theme=dark" alt="Stats" />
