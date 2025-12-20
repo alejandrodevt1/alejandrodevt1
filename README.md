@@ -50,12 +50,12 @@
 
 ## Estadisticas del repositorio
 
-<table width="100%">
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
   <tr>
-    <td width="50%" align="center" valign="top">
+    <td align="center" valign="top" style="border: none;">
       <img src="https://github-readme-stats.vercel.app/api?username=alejandrodevt1&show_icons=true&theme=dark" alt="Stats" />
     </td>
-    <td width="50%" align="center" valign="top">
+    <td align="center" valign="top" style="border: none;">
       <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=alejandrodevt1&layout=compact&theme=dark" alt="Top Langs" />
     </td>
   </tr>
